@@ -1,0 +1,21 @@
+# Definition of Done — Código (Kotlin + Spring Boot)
+
+- [ ] PR criado com descrição clara (usa template QA)
+- [ ] PR contém apenas 1 task atômica (≤ 300 linhas de diff, reviewável em 15 min)
+- [ ] Task pode ser mergeada sozinha sem quebrar build ou funcionalidades existentes
+- [ ] CI/CD pipeline verde (lint, test, build)
+- [ ] `./gradlew test` passando (unitários + integração)
+- [ ] `./gradlew ktlintCheck` limpo (se configurado)
+- [ ] `./gradlew detekt` sem issues críticas (se configurado)
+- [ ] Cobertura de testes > 80% nas regras de negócio (JaCoCo)
+- [ ] Nenhum code smell crítico: `!!`, `lateinit var` em Service, `var` em DTO, funções > 20 linhas
+- [ ] Segue convenções de código do projeto (idioma, estilo, nomes)
+- [ ] Validações de domínio implementadas (`require`, `check`, `@Valid`)
+- [ ] Tratamento de exceções adequado (`@ControllerAdvice`, `ProblemDetail`)
+- [ ] Logs estruturados (JSON) sem dados sensíveis
+- [ ] Revisão de código aprovada (QA) — incluindo verificação de README
+- [ ] Sem código morto, debug logs ou comentários obsoletos
+- [ ] Sem secrets ou credenciais expostas
+- [ ] Backward compatibility mantida
+- [ ] Injeção de dependência por construtor (`val`)
+- [ ] DTOs/VOs imutáveis (`data class` com `val`)
