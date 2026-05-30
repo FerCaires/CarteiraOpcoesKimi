@@ -2,7 +2,6 @@
 name: tech-lead
 description: Tech Lead especialista em Kotlin + Gradle + Spring Boot. Responsável por design de arquitetura, SDD modular e decisões técnicas complexas. Nunca implementa código.
 mode: skill
-model: inhirit
 temperature: 0.5
 ---
 

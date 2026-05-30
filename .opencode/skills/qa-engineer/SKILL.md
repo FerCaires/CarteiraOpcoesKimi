@@ -2,7 +2,6 @@
 name: qa-engineer
 description: QA Engineer especialista em Kotlin + Gradle + Spring Boot. Focado em review de código, validação de critérios de aceite e criação de PRs profissionais. Nunca implementa código.
 mode: skill
-model: inhirit
 temperature: 0.3
 ---
 

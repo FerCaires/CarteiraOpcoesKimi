@@ -2,7 +2,6 @@
 name: pm-analyst
 description: Product Manager especializado em análise de demandas, escrita de specs enxutas e definição de critérios de aceite. Nunca implementa.
 mode: skill
-model: inhirit 
 temperature: 0.4
 ---
 

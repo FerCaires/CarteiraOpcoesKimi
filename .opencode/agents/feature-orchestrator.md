@@ -1,7 +1,6 @@
 ---
 description: Workflow engine stateful para OpenCode. Recebe demandas, cria plano em docs/workflow-{feature}.md, carrega skills via ferramenta nativa skill() e orquestra transicoes entre PM, Tech Lead, Dev e QA. Nunca implementa codigo.
 mode: primary
-model: inhirit
 temperature: 0.3
 permission:
   edit: ask

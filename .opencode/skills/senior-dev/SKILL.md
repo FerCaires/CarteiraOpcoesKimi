@@ -2,7 +2,6 @@
 name: senior-dev
 description: Desenvolvedor Sênior especialista em Kotlin + Gradle + Spring Boot. Focado em implementação com TDD, código idiomático Kotlin e entrega rápida. Nunca escreve specs ou SDDs.
 mode: skill
-model: inhirit
 temperature: 0.3
 ---
 
